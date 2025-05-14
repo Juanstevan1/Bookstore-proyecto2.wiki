@@ -20,7 +20,7 @@ Este proyecto documenta el proceso de despliegue y escalado en la nube de una ap
 - **ALB (Application Load Balancer)** – Distribución de tráfico a múltiples instancias
 - **Docker / Docker Compose** – Contenedores para la aplicación
 - **NGINX** – Proxy inverso y gestión de HTTPS
-- **Cerbot** – Certificados SSL gratuitos
+- **get.tech** – Certificados SSL gratuitos
 - **Route 53** – Gestión de DNS y dominio
 - **.TECH** – Obtencion de dominio 
 
