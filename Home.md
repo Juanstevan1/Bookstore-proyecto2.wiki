@@ -4,10 +4,10 @@ Este proyecto documenta el proceso de despliegue y escalado en la nube de una ap
 
 ## Objetivos
 
-1. **Despliegue Monolítico **  
+1. **Despliegue Monolítico**  
    Desplegar la aplicación en una máquina virtual EC2, con dominio propio, certificado SSL, y NGINX como proxy inverso.
 
-2. **Escalamiento en la nube **  
+2. **Escalamiento en la nube**  
    Escalar la aplicación utilizando Auto Scaling Groups, Balanceador de Carga (ALB), Base de datos administrada (RDS), y almacenamiento compartido (EFS) para soportar múltiples instancias.
 
 ---
