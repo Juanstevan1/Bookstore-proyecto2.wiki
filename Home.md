@@ -22,4 +22,5 @@ Este proyecto documenta el proceso de despliegue y escalado en la nube de una ap
 - **NGINX** – Proxy inverso y gestión de HTTPS
 - **Cerbot** – Certificados SSL gratuitos
 - **Route 53** – Gestión de DNS y dominio
+- **.TECH** – Obtencion de dominio 
 
