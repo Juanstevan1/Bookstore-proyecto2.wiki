@@ -26,3 +26,58 @@ El despliegue de la aplicación se abordó desde una perspectiva de infraestruct
 - **Alta Disponibilidad**: Gracias al uso de ALB y Auto Scaling, se garantiza que haya siempre al menos una instancia disponible.
 - **Separación de recursos**: La base de datos y archivos estáticos están desacoplados de las instancias de aplicación.
 - **Seguridad**: Certificados SSL y grupos de seguridad estrictos limitan el tráfico permitido.
+
+---
+
+## Arquitectura Inicial – Objetivo 1
+
++------------+
+|   Cliente  |
++------------+
+      |
+      v
++------------+
+|   NGINX    |   ← Proxy inverso + SSL
++------------+
+      |
+      v
++----------------------+
+| Docker (Flask App)   |
+| Docker (MySQL local) |
++----------------------+
+      |
+      v
++------------------+
+|  Disco Local EC2 |
++------------------+
+
+## Arquitectura Final – Escalamiento en AWS
+
+                      +-----------+
+                      |  Cliente  |
+                      +-----------+
+                            |
+                            v
+                +--------------------------+
+                | Application Load Balancer|
+                +--------------------------+
+                      /            \
+                     /              \
+          +----------------+  +----------------+
+          |   EC2 Instancia|  |   EC2 Instancia|
+          |   (Docker App) |  |   (Docker App) |
+          +----------------+  +----------------+   
+                |   \               /   |
+                |    \             /    |
+                v     v           v     v
+            +-----------------------------+
+            |         EFS (archivos)      |
+            +-----------------------------+
+
+                      |
+                      v
+               +---------------+
+               |     RDS       |
+               |   (MySQL)     |
+               +---------------+
+
