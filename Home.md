@@ -2,7 +2,7 @@
 
 Este proyecto documenta el proceso de despliegue y escalado en la nube de una aplicación monolítica tipo e-commerce, utilizando servicios de Amazon Web Services (AWS). El objetivo principal es asegurar la disponibilidad, escalabilidad y buena práctica en la infraestructura de la aplicación sin modificar su lógica interna.
 
-# Integrantes
+##  Integrantes
 * Camilo Córdoba
 * Juan Esteban Garcia
 * Nicolas Peña
